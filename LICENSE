@@ -1,57 +1,71 @@
-# Möbius Phase Retrieval SDK License Notice
+RetryIX Möbius Phase Retrieval SDK — Restricted Research License
+Version 1.0 | PROPOSED FOR OWNER AND LEGAL REVIEW — NOT YET EFFECTIVE
+Copyright (c) 2026 RetryIX / Ice Xu, to the extent of their respective rights.
+All rights reserved except as expressly granted below.
+Repository: https://github.com/ixu2486/mobius_phase_retrieval
 
-This SDK package is distributed under the official RetryIX licensing terms for the Möbius Phase Retrieval SDK.
+1. Scope and definitions
+1.1 "Licensor" means the actual holder(s) of the rights in the Covered Materials, acting through RetryIX or a duly authorized representative. "You" means the person or legal entity exercising rights under this License; a representative accepting on behalf of an entity must have authority to bind it.
+1.2 "Covered Materials" means the copyrightable source and object code, documentation, original diagrams, examples, tests, benchmarks, datasets and other works expressly distributed by Licensor under this License, including the public application-layer Möbius phase-aware retrieval interface. Third-party materials identified as governed by other terms remain governed by those terms. No ownership of third-party or public-domain material is asserted.
+1.3 "Licensed Adaptation" means a modification, translation, port, reimplementation or other work to the extent it reproduces or adapts protected expression of Covered Materials, or otherwise exercises rights granted by this License. A different programming language, interface, representation, or delivery method does not by itself avoid this definition. Independently created works that do not exercise such rights are excluded.
+1.4 "Noncommercial Research" means personal study, education, academic research, reproduction of published experiments, or independent evaluation not primarily directed toward commercial advantage or monetary compensation arising from use of Covered Materials. Ordinary academic salaries, public grants, tuition, and publication fees do not alone make an activity commercial. Product-directed research, commissioned development for commercial benefit, or work intended for commercial transfer or deployment is not Noncommercial Research even if performed by a nonprofit or university.
+1.5 "Commercial Use" means use of Covered Materials or Licensed Adaptations in, for, or materially supporting a business, revenue-generating activity, paid service, product development, internal business operations, commercial evaluation or deployment, or another activity directed toward commercial advantage. Free trials, indirect monetization, subsidized services and pre-revenue development can qualify. An entity's legal form alone does not decide the purpose.
+1.6 "AI System" means a machine-learning, generative, reasoning, retrieval, agentic or other computational intelligence system, including models, weights, adapters, datasets, evaluators, reward models, and supporting learning or optimization pipelines.
 
-## License Summary
+2. Limited grant and acceptance
+2.1 Subject to this License, Licensor grants You a worldwide, royalty-free, nonexclusive, nontransferable license under Licensor's copyright to reproduce, execute, inspect and modify Covered Materials solely for Noncommercial Research and to distribute copies and Licensed Adaptations as permitted by Section 5. No other rights are granted by implication, estoppel or otherwise, except as required by law.
+2.2 You accept these conditions by knowingly exercising rights that require this License after receiving reasonable notice of its terms, or by expressly accepting it. Mere viewing, lawful quotation, or an act independently permitted by law does not itself constitute acceptance. Where affirmative assent is legally required, it must be obtained separately.
+2.3 This is a source-available restricted license, not an OSI-approved open-source license. No entitlement to support, updates, private code, hosting, or services is granted.
 
-- Personal, academic, educational, and non-commercial research use is free and encouraged.
-- Commercial use requires a separate written commercial license from RetryIX.
+3. Commercial reservation
+3.1 No Commercial Use is authorized. It requires a separate prior written agreement signed by Licensor or its authorized representative, specifying the licensee, scope, term and authorized uses.
+3.2 Examples include SaaS, enterprise deployment and internal business tools, paid services, commercial R&D and proof-of-concept work, cloud/data-center retrieval, enterprise search, proprietary memory systems, AI inference or model-serving platforms, and integration into proprietary commercial products.
+3.3 You may not use affiliates, contractors, subsidiaries, academic partners, intermediaries, hosted services or indirect access to exercise rights outside the authorized scope. A license for one entity or purpose does not automatically extend to others. A later commercial license does not release earlier claims unless expressly agreed in writing.
 
-Commercial use includes, but is not limited to:
+4. Research integrity, attribution and provenance
+4.1 In any distribution of Covered Materials or Licensed Adaptations, preserve copyright, author, license, patent and source notices that apply. Identify the original repository, version or commit where known, and mark substantial modifications, their dates and their responsible authors. Do not remove or falsify provenance notices.
+4.2 In publications, demonstrations, technical reports, benchmarks and public claims materially relying on Covered Materials under this License, give clear, reasonably prominent credit for the specific contribution relied upon. Distinguish the original work, your modifications, independently obtained results and third-party contributions. Include a citation to the repository and, where available, the release or commit actually used. A citation in a hidden or inaccessible record is not sufficient when the contribution is central to a public claim.
+4.3 You must not knowingly or recklessly misrepresent a discovery, method, architecture, implementation or result obtained from Covered Materials as your own independent discovery; fabricate an independent-development history; falsely claim original authorship, inventorship or endorsement; or conceal material reliance in order to obtain research priority, commercial credit or intellectual property rights. This applies to public statements and patent or other rights applications made in reliance on the Covered Materials, subject to applicable inventorship and disclosure law. This clause does not require false attribution or naming a person who does not legally qualify as an inventor.
+4.4 Suggested citation: Ice Xu / RetryIX, Möbius Phase Retrieval SDK, [release or commit], https://github.com/ixu2486/mobius_phase_retrieval. Identify the specific relied-upon component and modifications. Correct material attribution errors promptly after learning of them, through the same publication channel where reasonably practicable.
+4.5 Nothing prohibits good-faith criticism, negative results, independent replication, or accurate priority disputes. Similarity alone is not proof of copying or reliance. No exclusive right in prime numbers, general mathematical facts, public-domain ideas or independently developed technology is asserted.
 
-- SaaS products
-- Enterprise deployment
-- Internal business tools
-- Paid services
-- Revenue-generating applications
-- Cloud or data-center retrieval systems
-- AI inference or model-serving platforms
-- Integration into proprietary commercial products
+5. Distribution, derivatives and third parties
+5.1 You may redistribute unmodified Covered Materials or Licensed Adaptations solely for Noncommercial Research, with this License and applicable notices intact, and in a form that clearly identifies the original Covered Materials and your changes. You must not represent the Covered Materials as available under MIT, Apache, GPL, public-domain or other conflicting terms, or impose downstream terms that purport to authorize prohibited uses of the Covered Materials. Recipients obtain any rights in the original Covered Materials directly from Licensor under this License, not by sublicense from You. You may separately license your own separable contributions without expanding rights in the Covered Materials.
+5.2 You may not sell, sublicense, rent, commercially host, or supply Covered Materials or Licensed Adaptations to enable prohibited uses. You may not knowingly assist another person to evade these restrictions through reformatting, translation, encapsulation, API access, a binary-only distribution, or a nominally independent intermediary.
+5.3 Mere independent interoperability, lawful use of an API, or independently authored software is not automatically a Licensed Adaptation. License compatibility must be assessed separately. No rights in ordinary user data or independently created outputs are claimed merely because the SDK processed them.
 
-## Scope Boundary
+6. AI training, optimization and data mining reservation
+6.1 Except under a separate prior written AI-use authorization from Licensor, the grant in Section 2 does not authorize using Covered Materials or Licensed Adaptations as inputs, targets, supervision, examples, evaluation feedback or other development assets for training, pretraining, continued training, fine-tuning, instruction tuning, reinforcement learning, preference optimization, distillation, model merging, synthetic training-data generation, or other improvement of AI Systems, whether commercial or noncommercial. No grant is made for transferring protected material into reusable knowledge stores, embeddings or datasets intended for third-party AI capability development or product use.
+6.2 The same reservation covers collection, crawling, scraping, indexing, extraction, transformation, translation, annotation, summarization or redistribution for those restricted purposes, including through a third-party dataset, proxy service, model output or contractor, to the extent the activity exercises rights controlled by Licensor. It also covers using protected materials to optimize another provider's system through feedback, telemetry or model-development evaluations, including improvements that do not change model weights.
+6.3 Noncommercial Research may include running the public SDK with an existing AI model for isolated inference, debugging, retrieval experiments or reproducible evaluation of the SDK, provided the use is not directed toward improving the model or a third party's reusable AI capabilities; the provider is not authorized to reuse the materials for training or optimization; and applicable distribution and confidentiality conditions are met. Temporary indexing necessary for the authorized local experiment is allowed. Ordinary project-local records and lawful search-engine indexing for discoverability are not prohibited merely because automated tools are involved. A commercial inference, service, or deployment still requires Section 3 authorization.
+6.4 Licensor expressly reserves all text and data mining rights for AI development or training, including rights under Article 4(3) of Directive (EU) 2019/790 as implemented by applicable law. No permission for these activities is implied by public accessibility, downloading, forking, or failure to deploy technical blocking measures. This reservation does not override mandatory research exceptions, fair use, fair dealing or other rights independently granted by law. Any authorization must specify the permitted materials, purpose, models, downstream recipients, retention, reuse and termination conditions.
+6.5 No blanket right to ownership of model weights, third-party outputs or independently generated data is claimed. The legal consequences of unauthorized training or retention depend on applicable law and any binding agreement.
 
-This public SDK covers only the application-layer Möbius phase-aware retrieval interface.
+7. Private technology, confidential materials and patents
+7.1 The public SDK is limited to the application-layer retrieval and memory-governance interface. It does not grant access or rights to private RetryIX runtime internals, MemoryKernel scheduling or routing, VirtualPIM resident execution, TurboQuant-compatible backend internals, PIM opcode mapping, SPD/EEPROM physical memory interfaces, hardware-specific execution and routing, magnetic-field/quantum/physical transport mechanisms, unpublished architectures, or patent-sensitive core technologies. The list is illustrative, not a claim of ownership of third-party technology.
+7.2 No license under any patent, trademark or trade secret is granted. If a patent license is needed for otherwise permitted research, obtain it separately unless applicable law permits the use. Any private technology disclosure, evaluation or integration requires separate written authorization and, where appropriate, a confidentiality agreement. Public disclosure of one component is not consent to obtain or disclose other components.
+7.3 If You receive material identified as private or confidential by mistake, this License provides no right to exploit or redistribute it. If bound by this License and to the extent lawful, notify Licensor, restrict further access and cooperate in reasonable containment; preserve evidence when legally required. Nothing imposes secrecy on information already lawfully public or independently known, or restricts protected reporting, lawful disclosure, or mandatory rights.
+7.4 Do not circumvent access controls, misuse credentials, or obtain private components without authorization. This does not prohibit lawful independent study or interoperability research, mandatory reverse-engineering exceptions, or activities independently authorized by law.
 
-This license notice does not grant rights to private RetryIX technologies, including but not limited to:
+8. Records, compliance and incident response
+8.1 If You distribute a Licensed Adaptation or publish a material research claim under this License, maintain reasonably sufficient provenance records: source version/commit, material modifications, attribution and dates. Retain these records for three years after the last relevant distribution or publication, to the extent lawful and reasonably practicable. Do not collect unrelated personal data to comply with this requirement.
+8.2 Upon a specific, credible, documented concern about compliance, Licensor may request a proportionate written explanation and relevant nonprivileged provenance records. You must reasonably cooperate to the extent lawful and consistent with confidentiality and third-party rights. This is not a right to unrestricted inspection, access to model weights, confidential systems or personal records. Commercial audits, processor obligations, detailed deletion and verification rights must be specified in the relevant signed agreement.
+8.3 If You discover unauthorized use under this License, promptly stop further unauthorized processing and distribution, take reasonable steps to contain it, notify Licensor of material incidents without undue delay, and remove unauthorized copies within Your control where lawful and technically feasible. Preserve necessary legal evidence and segregate required retained copies from operational use. No unconditional obligation to destroy entire models or independently owned systems is asserted by this public license; remedies depend on applicable law or separate agreement.
 
-- RetryIX private runtime internals
-- MemoryKernel internal scheduling
-- VirtualPIM resident execution paths
-- TurboQuant-compatible backend internals
-- SPD / EEPROM physical memory interface designs
-- Hardware-specific routing logic
-- Patent-sensitive RetryIX core technology
+9. Termination and remedies
+9.1 Rights granted by this License terminate for material breach. For an inadvertent, remediable first breach, rights are automatically reinstated if You fully cure it within 30 days of discovery or notice, whichever occurs first, unless Licensor has lawfully terminated them permanently for a deliberate or repeated material breach. Cure does not automatically waive accrued claims. Other reinstatement requires written authorization.
+9.2 Upon termination, cease exercising the terminated rights and discontinue unauthorized distribution and use, subject to mandatory law. Lawfully licensed downstream recipients who remain compliant do not automatically lose their independent licenses. Sections concerning attribution, retained rights, confidentiality where applicable, records, remedies and liability survive to the extent necessary and lawful.
+9.3 Licensor may pursue remedies available under applicable law, including correction, cessation, damages or injunctive relief where legally justified. No automatic finding of infringement, fixed penalty or transfer of ownership is created by an allegation alone.
 
-## Precedence and Legal Effect
+10. Warranty, liability and marks
+10.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, NON-INFRINGEMENT OR SECURITY. NO RESEARCH OR BENCHMARK RESULT IS A WARRANTY OF PERFORMANCE.
+10.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE COVERED MATERIALS. NOTHING EXCLUDES LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+10.3 No trademark or endorsement rights are granted. Accurate nominative references for attribution, compatibility or criticism remain permitted as applicable.
 
-This notice is provided for informational purposes only.
+11. Precedence, versions and legal limits
+11.1 A separately signed agreement controls only within its expressly defined scope. Third-party components retain their own terms. This LICENSE controls over summaries and notices for Covered Materials to which it applies. Mandatory law and binding platform agreements are not displaced by this License.
+11.2 This version applies only to materials expressly released under it after Owner approval. Earlier valid grants and independently existing rights are not retroactively revoked. A later version does not unilaterally modify a prior binding agreement. The rights applicable to a copy depend on the version and grant under which it was lawfully obtained.
+11.3 No restriction applies to an act that does not require Licensor's authorization under applicable law, including independent discovery and mandatory statutory exceptions. If a provision is unenforceable, the remaining provisions continue to the extent lawful. No waiver is inferred from a delay in enforcement. The applicable law and competent forum are determined by applicable conflict-of-laws rules unless specified in a valid signed agreement.
+11.4 Contact for commercial, AI-use or private technology authorization: use the official contact published by RetryIX in the repository, or https://github.com/ixu2486. A request or silence is not consent. Do not send confidential materials in public issues.
 
-In case of any conflict or ambiguity:
-
-1. The official license file(s) in this repository shall prevail.
-2. Any separately executed written commercial license agreement between you and RetryIX shall prevail.
-3. Private RetryIX runtime, PIM, hardware-routing, and patent-sensitive technologies remain outside the scope of this public SDK license unless expressly licensed in writing.
-
-## See Also
-
-- [LICENSE](LICENSE)
-- [LICENSE_SUMMARY.md](LICENSE_SUMMARY.md)
-- [docs/ARCHITECTURE_BOUNDARY.md](docs/ARCHITECTURE_BOUNDARY.md)
-
-## Commercial License Contact
-
-Contact: ice____@msn.com
-
----
-
-Copyright © 2026 RetryIX. All rights reserved.
+END OF PROPOSED LICENSE

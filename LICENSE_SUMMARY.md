@@ -1,47 +1,28 @@
-# License Summary (Möbius Phase Retrieval SDK)
+# License Summary — Möbius Phase Retrieval SDK
 
-This file is a plain-language summary for SDK adopters.  
-For binding legal terms, consult official RetryIX licensing terms and repository license files.
+**Proposed v1.0 — not effective until approved by the rights holder.**
+This summary is informational. The applicable `LICENSE` and any signed separate agreement control.
 
-## Public Research Use
-Personal, academic, and non-commercial research use is free.
+| Activity | Proposed authorization |
+|---|---|
+| Personal study, academic research, education, noncommercial replication | Free, subject to attribution and the license |
+| Isolated noncommercial inference / SDK evaluation | Allowed, subject to §6.3; no model improvement or provider reuse |
+| Noncommercial redistribution and adaptations | Allowed with notices, provenance and unchanged upstream restrictions |
+| Product-directed research, internal enterprise tools, trials, SaaS, model-serving | Prior signed commercial agreement |
+| AI training, tuning, distillation, synthetic training data, feedback optimization | Prior signed AI-use authorization, even if noncommercial, except independent statutory rights |
+| Private runtime, hardware/PIM internals, unpublished core | Outside public grant; separate written authorization |
+| Independent mathematical research or lawful criticism | Not restricted by this license |
 
-## Commercial Use
-Commercial use requires a separate commercial license from RetryIX.
-Commercial license contact: `ice____@msn.com` (can be replaced with an official RetryIX licensing mailbox in future releases).
+## Research integrity
+Credit the actual contribution and version of the SDK. Distinguish original work, adaptations and independent results. Do not knowingly or recklessly misrepresent a result obtained from RetryIX as an independent discovery, falsify provenance or claim false authorship/inventorship. Similarity is not proof of copying. No monopoly over prime numbers or general mathematical facts is claimed.
 
-Commercial use includes (not exhaustive):
-- Cloud services
-- Data-center retrieval systems
-- AI inference platforms
-- Enterprise search systems
-- Model-serving infrastructure
-- Proprietary memory systems
-- Integration into commercial products
+Suggested citation: Ice Xu / RetryIX, Möbius Phase Retrieval SDK, [release or commit], https://github.com/ixu2486/mobius_phase_retrieval.
 
-## Excluded Private Technologies
-This SDK license does not grant rights to:
-- RetryIX private runtime internals
-- PIM execution paths
-- MemoryKernel scheduling
-- VirtualPIM resident execution
-- TurboQuant-compatible backend integration
-- SPD / EEPROM physical memory interface designs
-- Hardware-specific routing logic
-- Magnetic-field, quantum, or physical transport mechanisms
-- Patent-sensitive RetryIX core technology
+## Public architecture boundary
+The public SDK covers application-layer phase-aware retrieval and memory governance, including full-reptend prime phase coordinates, Möbius half-turn latent pairing, visibility/importance classification and hybrid retrieval. It does not license private RetryIX runtime, MemoryKernel, VirtualPIM, TurboQuant-compatible backend, PIM opcode mapping, SPD/EEPROM physical contracts, hardware routing, physical transport or patent-sensitive core technology. Any public communication demonstration is limited to the files expressly released under the applicable license; it does not grant access to private implementation or change a previous version's grant.
 
-## Boundary Reminder
-This SDK package covers only the public application-layer Möbius phase-aware retrieval interface.  
-Private RetryIX internals are not licensed through this SDK boundary.
+## AI / TDM reservation
+Rights in covered materials for AI training and optimization and associated text and data mining are expressly reserved, including under Article 4(3) of EU Directive 2019/790 where applicable. Mandatory exceptions and independent lawful use are unaffected. See `LICENSE` §6 and `AI_USAGE_NOTICE.md`.
 
-## License Precedence
-This summary is not a substitute for the binding repository license or written commercial license agreement.
-If there is any conflict, the official repository license and separately executed RetryIX commercial license terms control.
-
-## DS-MCTI Seven-Layer Closure Boundary
-
-The public communication demo includes a limited reproducible demonstration of the seven-layer DS-MCTI closure route:
-
-```text
-1/7 -> 1/17 -> 1/19 -> 1/23 -> 1/29 -> 1/47 -> 1/58 => 1/7
+## Precedence and contact
+`LICENSE` controls this summary; a separately signed agreement controls its specified scope. Earlier grants remain governed by their original terms. For authorization, use the official RetryIX repository contact or https://github.com/ixu2486. Do not post confidential details in public issues.
